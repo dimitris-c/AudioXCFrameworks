@@ -1,0 +1,6 @@
+// Applied to every xcodebuild call through XCODE_XCCONFIG_FILE, so the upstream
+// projects stay untouched. Matches AudioStreaming's minimum platforms; current
+// Xcode releases no longer build for upstream's macOS 11.0.
+MACOSX_DEPLOYMENT_TARGET = 13.0
+IPHONEOS_DEPLOYMENT_TARGET = 15.0
+TVOS_DEPLOYMENT_TARGET = 16.0
